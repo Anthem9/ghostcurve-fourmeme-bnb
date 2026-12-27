@@ -1,0 +1,155 @@
+{
+  "verifiedAtUtc": "2026-12-27T07:23:07.522364+00:00",
+  "hackathon": {
+    "platform": "HackQuest",
+    "name": "BNB Privacy Hackathon",
+    "url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+    "window": "2026-12-15 to 2027-01-15T23:59:00Z",
+    "requiredLinks": [
+      "Project codebase",
+      "App website",
+      "X post introducing the product",
+      "Video pitch"
+    ]
+  },
+  "track": {
+    "id": 2728,
+    "customTrackUuid": "4947fb20-6acd-417b-b0e1-9dc62507bae2",
+    "exactName": "Four.meme \u2014 Private Moves, Public Memes",
+    "prizePoolUsd": 5000,
+    "prizeBreakdown": {
+      "firstPlaceUsd": 3000,
+      "secondPlaceUsd": 2000
+    },
+    "partnerSubmissionForm": "https://forms.gle/PHLkDp7UPaMd7tog8",
+    "simulationAllowed": true,
+    "mainnetDeployRequired": false,
+    "challengeSummary": "Build a privacy-powered app, tool or mechanism on BNB Chain for launching, trading, owning or interacting with memecoins, Stock Meme assets or other onchain assets. Explain what information stays private, who can still see it, and how others can verify the rules.",
+    "judgingRubric": [
+      {
+        "criterion": "Privacy and threat model",
+        "weightPct": 30,
+        "detail": "Show meaningful protection and explain the threat model."
+      },
+      {
+        "criterion": "Ecosystem fit for Four.meme and BNB Chain",
+        "weightPct": 25,
+        "detail": "Explain the value to Four.meme and BNB Chain; credible path to integrating with OpenFour Hub/Boost."
+      },
+      {
+        "criterion": "Innovation",
+        "weightPct": 20,
+        "detail": "Show what is original about the mechanism."
+      },
+      {
+        "criterion": "Execution, tests and security reasoning",
+        "weightPct": 15,
+        "detail": "Demonstrate working code, tests and security reasoning."
+      },
+      {
+        "criterion": "User experience",
+        "weightPct": 10,
+        "detail": "Make participation accessible and practical."
+      }
+    ],
+    "builderResources": {
+      "openFourBuilderGuide": "https://app.notion.com/p/OpenFour-Builder-Guide-41c82432581b808f939ec82bfda3b890",
+      "openFourDocsGithub": "https://github.com/four-meme-community/openfour-docs",
+      "officialPartnerWebsite": "https://four.meme/",
+      "openFourAnnouncement": "https://x.com/openfour_dev/status/2114977125715554408"
+    }
+  },
+  "bscLiveTelemetry": {
+    "rpcEndpoint": "https://bsc-rpc.publicnode.com",
+    "chainId": 56,
+    "verifiedBlockNumber": 141751636,
+    "contracts": {
+      "tokenManager2Proxy": {
+        "address": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+        "bytecodeBytes": 170,
+        "erc1967Implementation": "0x1f3aff43878799e004208b07b3736520b4baea8f",
+        "implementationBytecodeBytes": 24531,
+        "liveBalanceWei": "5471541594188525672492",
+        "liveBalanceBnb": 5471.541594
+      },
+      "tokenManagerHelper3": {
+        "address": "0xF251F83e40a78868FcfA3FA4599Dad6494E46034",
+        "bytecodeBytes": 1101,
+        "verifiedReadMethods": [
+          "getTokenInfo(address)",
+          "tryBuy(address,uint256,uint256)"
+        ]
+      }
+    },
+    "recentWindow300Blocks": {
+      "fromBlock": 141751336,
+      "toBlock": 141751636,
+      "totalLogs": 1067,
+      "eventCounts": {
+        "TokenCreate": 15,
+        "TokenPurchase": 288,
+        "0x48063b12": 288,
+        "TokenSale": 238,
+        "0x741ffc46": 238
+      }
+    },
+    "sampledLiveCurves": [
+      {
+        "token": "0xc221f60670e169dfda74da08ea1214ccc94cffff",
+        "version": 2,
+        "tokenManager": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+        "quote": "0x0000000000000000000000000000000000000000",
+        "quoteSymbol": "BNB",
+        "lastPriceWei": "5426661128",
+        "tradingFeeRateBps": 100,
+        "minTradingFeeWei": "0",
+        "launchTime": 0,
+        "offersWei": "799999706519025834000000000",
+        "maxOffersWei": "800000000000000000000000000",
+        "fundsWei": "1592621359218",
+        "maxFundsWei": "17018000000000000000",
+        "liquidityAdded": false
+      },
+      {
+        "token": "0xb0c485684358285304acb8bd9dccdcac5769ffff",
+        "version": 2,
+        "tokenManager": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+        "quote": "0x55d398326f99059fF775485246999027B3197955",
+        "quoteSymbol": "USDT",
+        "lastPriceWei": "3202293905294",
+        "tradingFeeRateBps": 100,
+        "minTradingFeeWei": "0",
+        "launchTime": 0,
+        "offersWei": "797730729742651552000000000",
+        "maxOffersWei": "800000000000000000000000000",
+        "fundsWei": "7251515646655424621",
+        "maxFundsWei": "10000000000000000000000",
+        "liquidityAdded": false
+      }
+    ],
+    "sampleTryBuy1Bnb": {
+      "token": "0xc221f60670e169dfda74da08ea1214ccc94cffff",
+      "inputFundsWei": "1000000000000000000",
+      "tokenManager": "0x5c952063c7fc8610FFDB798152D69F0B9550762b",
+      "quote": "0x0000000000000000000000000000000000000000",
+      "estimatedTokensWei": "155956352632317357000000000",
+      "estimatedCostWei": "990099009900990092",
+      "estimatedFeeWei": "9900990099009900",
+      "amountMsgValueWei": "1000000000000000000"
+    }
+  },
+  "openFourInterfaceParity": {
+    "sourceRepo": "https://github.com/four-meme-community/openfour-docs",
+    "implementedInterfaces": [
+      "IOpenFourTradeModule",
+      "IOpenFourCustomDataModule",
+      "IOpenFourModuleSchema",
+      "ITagDescriptor"
+    ],
+    "moduleTags": {
+      "tradeModule": "module.trade.ghost_curve",
+      "customDataModule": "module.data.ghost_curve"
+    },
+    "stockMemeSupport": "Supports both native BNB quoteAsset (0x0) and ERC-20 quoteAsset (USDT / 4Stock -> bStock SIH migration path)"
+  }
+}

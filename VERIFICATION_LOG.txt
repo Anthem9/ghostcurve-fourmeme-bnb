@@ -1,0 +1,66 @@
+========================================================================
+GhostCurve (Track 2728: Four.meme — Private Moves, Public Memes)
+Full Verification Log — Generated 2026-12-27T07:31:46Z
+========================================================================
+
+--- [1/4] Foundry Smart Contract Suite (forge test -vv) ---
+No files changed, compilation skipped
+
+Ran 7 tests for test/GhostCurve.t.sol:GhostCurveTest
+[PASS] testBnbCalibrationMatchesLiveFourMemeTokenManager2() (gas: 584272)
+[PASS] testDecoyChaffTicketRefundsCleanlyWithZeroCurveDistortion() (gas: 1546380)
+[PASS] testEndToEndStealthCommitRelayedRevealUniformSettleAndClaim() (gas: 1791374)
+[PASS] testFourStockErc20StockMemeLaunchAndSellExit() (gas: 1437475)
+[PASS] testGraduationCapRefundsExcessAndLocksCurve() (gas: 734281)
+[PASS] testOpenFourTradeModuleAndCustomDataSchemaParity() (gas: 3577818)
+[PASS] testSelectiveDisclosureStealthClubMerkleProof() (gas: 500167)
+Suite result: ok. 7 passed; 0 failed; 0 skipped; finished in 54.25ms (14.92ms CPU time)
+
+Ran 8 tests for test/GhostCurveAdversarial.t.sol:GhostCurveAdversarialTest
+[PASS] testAttack1_Block0SniperBlockedDuringGhostWindow() (gas: 385320)
+[PASS] testAttack2_OddDepositSizeRejectedToPreventGraphFingerprinting() (gas: 389459)
+[PASS] testAttack3_RevealOrderGasWarYieldsZeroPriceAdvantage() (gas: 1515599)
+[PASS] testAttack4_InsiderStealthBundleCappedAtAuditableSupplyCeiling() (gas: 2386265)
+[PASS] testAttack5_CommitGrieferSlashedToLpReserve() (gas: 827011)
+[PASS] testAttack6_RogueRelayerFeeTamperingAndStealthHijackBlocked() (gas: 663833)
+[PASS] testAttack7_SlippageProtectedTicketRefundedCleanlyWithoutStranding() (gas: 1464574)
+[PASS] testAttack8_StealthClubReplayAndForgedBalanceBlocked() (gas: 568603)
+Suite result: ok. 8 passed; 0 failed; 0 skipped; finished in 54.24ms (22.99ms CPU time)
+
+Ran 3 tests for test/GhostCurveFuzz.t.sol:GhostCurveFuzzTest
+[PASS] testFuzz_BondingCurveNoArbitrageRoundTrip(uint96) (runs: 256, μ: 735565, ~: 735561)
+[PASS] testFuzz_UniformClearingPriceEquality(uint8,uint8,bool) (runs: 256, μ: 1567443, ~: 1543521)
+[PASS] testFuzz_WeiConservationAndSupplyCap(uint8,uint8,uint8,uint8,bool,bool,uint16,uint16) (runs: 256, μ: 2638634, ~: 2654756)
+Suite result: ok. 3 passed; 0 failed; 0 skipped; finished in 54.26ms (98.61ms CPU time)
+
+Ran 3 test suites in 58.29ms (162.75ms CPU time): 18 tests passed, 0 failed, 0 skipped (18 total tests)
+
+--- [2/4] Node.js Zero-Dependency Cryptographic Parity Suite ---
+=== GhostCurve Cryptographic Parity Suite (Node.js Zero-Dep) ===
+  [PASS] 1. Keccak-256 EVM parity (empty string & OpenFour module.trade.ghost_curve tagId)
+  [PASS] 2. EIP-5564 Dual-Key Stealth Address derivation & private-key recovery parity
+  [PASS] 3. Multi-ticket stealth unlinkability across 5 tickets for the same trader
+  [PASS] 4. GhostCurve Commitment ABI-encoding parity with GhostCurveEngine.computeCommitment
+  [PASS] 5. Selective-Disclosure Sorted-Pair Merkle Whale Club proof verification
+  [PASS] 6. Four.meme TokenManager2 bonding-curve calibration parity vs live BSC tryBuy (1 BNB)
+All 6/6 cryptographic parity tests passed!
+
+--- [3/4] Live Read-Only BSC Mainnet Four.meme Telemetry ---
+=== Live Read-Only BSC Mainnet Four.meme Telemetry ===
+RPC Endpoint:         https://bsc-dataseed.bnbchain.org
+Chain ID / Block:     56 / #141752846
+TokenManager2 Proxy:  0x5c952063c7fc8610FFDB798152D69F0B9550762b
+ERC-1967 Impl:        0x1f3aff43878799e004208b07b3736520b4baea8f
+TokenManager2 TVL:    5466.3928 BNB
+Last 60 Blocks Logs:  0 total (0 TokenCreate, 0 TokenPurchase, 0 TokenSale)
+Live BNB Meme Curve (0xc221f60670e169dfda74da08ea1214ccc94cffff):
+  version=2 feeRate=100bps maxOffers=800000000 maxFunds=17.018 BNB
+  tryBuy(1.0 BNB) -> 155,956,352.63 tokens (fee: 0.009901 BNB)
+Live ERC-20 Meme Curve (0xb0c485684358285304acb8bd9dccdcac5769ffff):
+  quote=0x55d398326f99059ff775485246999027b3197955 feeRate=100bps maxFunds=10000 USDT
+
+--- [4/4] Static Security, Zero-CDN, JS Syntax & Originality Audit ---
+[PASS] docs/index.html: 0 external CDN scripts/stylesheets (100% self-contained)
+[PASS] docs/index.html: inline JavaScript syntax verified cleanly by node --check
+[PASS] SUBMISSION_GUIDE.md X post length: 212 chars (limit <= 230)
+[PASS] Originality & Secret Hygiene Audit: 0 forbidden overlap names, 0 hardcoded secrets
